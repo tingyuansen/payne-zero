@@ -5,6 +5,8 @@ abstract: "Payne Zero calculates one-dimensional LTE stellar atmospheres and syn
 authors:
   - family-names: Ting
     given-names: Yuan-Sen
+  - family-names: Kim
+    given-names: Elliot M.
 version: "1.3"
 license: BSD-3-Clause
 repository-code: "https://github.com/tingyuansen/payne-zero"
