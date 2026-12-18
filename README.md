@@ -1,6 +1,6 @@
 # Payne Zero
 
-> **Project website:** [paynezero.com](https://paynezero.com)
+> **Project website:** [paynezero.com](https://paynezero.com) · **Paper:** [Ting & Kim (2026), The Open Journal of Astrophysics, 9](https://doi.org/10.33232/001c.171333)
 
 Payne Zero calculates one-dimensional local thermodynamic equilibrium (LTE) stellar atmospheres and synthetic spectra. It is a modern reimplementation of the physical calculation rather than a wrapper around the historical programs. Atmosphere iteration uses compiled kernels on multicore central processing units (CPUs), while spectral synthesis uses PyTorch kernels on NVIDIA or Apple graphics processing units (GPUs). The converged atmosphere passes directly to synthesis as a structured NumPy `.npz` archive.
 
@@ -223,16 +223,25 @@ Payne Zero-authored code is released under the [BSD 3-Clause License](LICENSE).
 
 ## Citation
 
-If Payne Zero contributes to a publication, please cite Ting & Kim, *The Payne Zero Project I: Stellar Spectra from Physical Models in Seconds*:
+If Payne Zero contributes to a publication, please cite Ting & Kim (2026), *The Payne Zero Project I: Stellar Spectra from Physical Models in Seconds*, [The Open Journal of Astrophysics, 9](https://doi.org/10.33232/001c.171333) ([arXiv:2607.24141](https://arxiv.org/abs/2607.24141)):
 
 ```bibtex
-@misc{ting2026paynezeroprojecti,
-      title={The Payne Zero Project I: Stellar Spectra from Physical Models in Seconds},
-      author={Yuan-Sen Ting and Elliot M. Kim},
-      year={2026},
-      eprint={2607.24141},
-      archivePrefix={arXiv},
-      primaryClass={astro-ph.SR},
-      url={https://arxiv.org/abs/2607.24141},
+@ARTICLE{2026OJAp....971333T,
+       author = {{Ting}, Yuan-Sen and {Kim}, Elliot M.},
+        title = "{The Payne Zero Project I: Stellar Spectra from Physical Models in Seconds}",
+      journal = {The Open Journal of Astrophysics},
+     keywords = {Solar and Stellar Astrophysics, Instrumentation and Methods for Astrophysics},
+         year = 2026,
+        month = sep,
+       volume = {9},
+        pages = {71333},
+          doi = {10.33232/001c.171333},
+archivePrefix = {arXiv},
+       eprint = {2607.24141},
+ primaryClass = {astro-ph.SR},
+       adsurl = {https://scixplorer.org/abs/2026OJAp....971333T},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
+
+`CITATION.cff` has the same information in machine-readable form.
